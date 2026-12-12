@@ -1,29 +1,127 @@
-div{
-    background-color: rgba(240, 248, 255, 0.425);
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgba(202, 185, 185, 0.603);
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    padding: 40px 15px;
+}
+
+.container {
+    background-color: rgba(240, 248, 255, 0.85);
     text-align: center;
     padding: 45px;
-    width: 30%;
-    display: block;
-    margin: auto ;
-    margin-top:80px;
+    width: 100%;
+    max-width: 500px;
+    margin: 40px auto;
     border-radius: 30px;
 }
 
 
-body{
-    background-color: rgba(202, 185, 185, 0.603);
+h1 {
+    color: rgba(43, 76, 226, 0.8);
+    margin-bottom: 25px;
 }
 
 
-h1{
-    color: rgba(43, 76, 226, 0.678);
+#form-tarefas {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
 }
 
-button{
-    color:rgb(0, 0, 0);
+#input-tarefa {
+    flex: 1;
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+}
+
+#input-tarefa:focus {
+    border-color: #2b4ce2;
+}
+
+#form-tarefas button {
+    padding: 12px 18px;
+    color: black;
     background-color: rgba(0, 0, 255, 0.116);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.2s;
 }
 
-button:hover{
-    transform:scaleX(1.01)
+#form-tarefas button:hover {
+    background-color: rgba(0, 0, 255, 0.25);
+    transform: scale(1.02);
 }
+
+
+#lista-tarefas {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#lista-tarefas li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 12px;
+    background-color: white;
+    border-radius: 8px;
+}
+
+
+
+.tarefa-label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+    text-align: left;
+    overflow-wrap: anywhere;
+}
+
+.tarefa-label input {
+    cursor: pointer;
+}
+
+.concluida {
+    text-decoration: line-through;
+    color: gray;
+}
+
+
+.btn-remover {
+    padding: 8px 12px;
+    color: white;
+    background-color: #dc3545;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.btn-remover:hover {
+    background-color: #b02a37;
+}
+
+
+
+#lista-tarefas .vazio {
+    justify-content: center;
+    color: gray;
+    background-color: transparent;
+}
+
